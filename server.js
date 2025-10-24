@@ -4,6 +4,9 @@
 const express = require('express');
 const bodyParser = require('body-parser');
 const { v4: uuidv4 } = require('uuid');
+const productRoutes = require('./routes/products');
+const mongoose = require('mongoose');
+
 
 // Initialize Express app
 const app = express();
@@ -42,7 +45,7 @@ let products = [
 
 // Root route
 app.get('/', (req, res) => {
-  res.send('Welcome to the Product API! Go to /api/products to see all products.');
+  res.send('Hello World!');
 });
 
 // TODO: Implement the following routes:
